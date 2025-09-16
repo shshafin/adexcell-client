@@ -1,0 +1,77 @@
+[
+  {
+    "id": "web-development",
+    "title": "Web Development",
+    "description": "Custom websites and web applications built with modern technologies for optimal performance and user experience.",
+    "features": [
+      "Responsive Design",
+      "SEO Optimization",
+      "Fast Loading Speed",
+      "Modern UI/UX",
+      "Cross-browser Compatibility"
+    ],
+    "technologies": ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+    "href": "/services/web-development",
+    "icon": "Code"
+  },
+  {
+    "id": "software-development",
+    "title": "Software Development",
+    "description": "Scalable software solutions tailored to your business needs with robust architecture and clean code.",
+    "features": [
+      "Custom Software Solutions",
+      "API Development",
+      "Database Design",
+      "Cloud Integration",
+      "Maintenance & Support"
+    ],
+    "technologies": ["Node.js", "Python", "PostgreSQL", "AWS"],
+    "href": "/services/software-development",
+    "icon": "Server"
+  },
+  {
+    "id": "app-development",
+    "title": "App Development",
+    "description": "Native and cross-platform mobile applications that deliver exceptional user experiences across all devices.",
+    "features": [
+      "iOS & Android Apps",
+      "Cross-platform Development",
+      "App Store Optimization",
+      "Push Notifications",
+      "Offline Functionality"
+    ],
+    "technologies": ["React Native", "Flutter", "Swift", "Kotlin"],
+    "href": "/services/app-development",
+    "icon": "Smartphone"
+  },
+  {
+    "id": "digital-marketing",
+    "title": "Digital Marketing",
+    "description": "Comprehensive digital marketing strategies to boost your online presence and drive business growth.",
+    "features": [
+      "SEO & SEM",
+      "Social Media Marketing",
+      "Content Strategy",
+      "Analytics & Reporting",
+      "Conversion Optimization"
+    ],
+    "technologies": ["Google Analytics", "Facebook Ads", "Google Ads", "SEMrush"],
+    "href": "/services/digital-marketing",
+    "icon": "TrendingUp"
+  },
+  {
+    "id": "wordpress-development",
+    "title": "WordPress Development",
+    "description": "Professional WordPress websites with custom themes, plugins, and comprehensive content management systems.",
+    "features": [
+      "Custom Theme Development",
+      "Plugin Development",
+      "E-commerce Integration",
+      "Performance Optimization",
+      "Security Hardening"
+    ],
+    "technologies": ["WordPress", "PHP", "MySQL", "WooCommerce"],
+    "href": "/services/wordpress-development",
+    "icon": "Globe"
+  }
+]

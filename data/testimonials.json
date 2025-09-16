@@ -1,0 +1,134 @@
+[
+  {
+    "id": "1",
+    "name": "Sarah Johnson",
+    "role": "CEO",
+    "company": "TechStart Inc",
+    "content": "Adexcell transformed our digital presence completely. Their premium approach and attention to detail exceeded our expectations. The team delivered a stunning website that perfectly captures our brand identity and has significantly improved our conversion rates.",
+    "rating": 5,
+    "avatar": "https://i.ibb.co.com/1tqCh2yD/javier-sierra-6jop-Fh-Zk-GGk-unsplash.jpg",
+    "project": "Corporate Website Redesign",
+    "industry": "Technology"
+  },
+  {
+    "id": "2",
+    "name": "Michael Chen",
+    "role": "Marketing Director",
+    "company": "Growth Co",
+    "content": "The Adexcell team delivered a stunning website that perfectly captures our brand. The results speak for themselves - 300% increase in conversions and exceptional user engagement. Their expertise in digital marketing integration was invaluable.",
+    "rating": 5,
+    "avatar": "https://i.ibb.co.com/Y41XB0Hq/bjorn-antonissen-jtkcfz49jzo-unsplash.jpg",
+    "project": "E-commerce Platform Development",
+    "industry": "Retail"
+  },
+  {
+    "id": "3",
+    "name": "Emily Rodriguez",
+    "role": "Founder",
+    "company": "Creative Studio",
+    "content": "Professional, reliable, and incredibly talented. Adexcell brought our vision to life with exceptional craftsmanship and modern design. The mobile app they developed has received outstanding reviews from our users.",
+    "rating": 5,
+    "avatar": "https://i.ibb.co.com/PZ54KnHQ/istockphoto-1180590221-612x612.jpg",
+    "project": "Mobile App Development",
+    "industry": "Creative Services"
+  },
+  {
+    "id": "4",
+    "name": "David Park",
+    "role": "CTO",
+    "company": "InnovateTech",
+    "content": "Working with Adexcell was a game-changer. Their technical expertise and premium service quality is unmatched in the industry. They delivered a complex software solution that exceeded all our performance requirements.",
+    "rating": 5,
+    "avatar": "https://i.ibb.co.com/CpZC38f5/depositphotos-13534665-stock-photo-handsome-and-smart-indian-corporate.webp",
+    "project": "Custom Software Development",
+    "industry": "Technology"
+  },
+  {
+    "id": "5",
+    "name": "Lisa Thompson",
+    "role": "Brand Manager",
+    "company": "Luxury Brands",
+    "content": "Adexcell understands luxury and premium branding like no other agency. They delivered beyond our wildest expectations with a website that truly reflects our high-end positioning and attracts our target clientele.",
+    "rating": 5,
+    "avatar": "https://i.ibb.co.com/xKjcH7qh/eastern-woman-cafe-1303-5401.jpg",
+    "project": "Luxury Brand Website",
+    "industry": "Fashion & Luxury"
+  },
+  {
+    "id": "6",
+    "name": "Ahmed Hassan",
+    "role": "Entrepreneur",
+    "company": "StartupBD",
+    "content": "The team at Adexcell is simply outstanding. They turned our startup idea into a beautiful, functional digital platform that has helped us secure funding and attract customers. Their support throughout the process was exceptional.",
+    "rating": 5,
+    "avatar": "https://i.ibb.co.com/4nC9T8qg/images-1.jpg",
+    "project": "Startup Platform Development",
+    "industry": "Fintech"
+  },
+  {
+    "id": "7",
+    "name": "Jennifer Williams",
+    "role": "Operations Manager",
+    "company": "HealthTech Solutions",
+    "content": "Adexcell delivered a comprehensive healthcare management system that has streamlined our operations significantly. Their attention to compliance requirements and user experience design was impressive.",
+    "rating": 5,
+    "avatar": "https://i.ibb.co.com/Q7962pJv/1708697306168.jpg",
+    "project": "Healthcare Management System",
+    "industry": "Healthcare"
+  },
+  {
+    "id": "8",
+    "name": "Robert Kim",
+    "role": "Digital Director",
+    "company": "Media Group",
+    "content": "The digital marketing strategy and website redesign by Adexcell has transformed our online presence. We've seen a 400% increase in organic traffic and significantly improved engagement rates across all platforms.",
+    "rating": 5,
+    "avatar": "https://i.ibb.co.com/LD6zWCSh/istockphoto-539221846-612x612.jpg",
+    "project": "Digital Marketing & Web Redesign",
+    "industry": "Media & Entertainment"
+  },
+  {
+    "id": "9",
+    "name": "Maria Garcia",
+    "role": "Restaurant Owner",
+    "company": "Gourmet Bistro",
+    "content": "Our restaurant's online ordering system and website created by Adexcell has been a huge success. Online orders have increased by 250% and the system is incredibly easy to manage. Highly recommended!",
+    "rating": 5,
+    "avatar": "https://i.ibb.co.com/pvfq3ZYF/783b118f48375e1f41e8ea39a37416bc.jpg",
+    "project": "Restaurant Website & Ordering System",
+    "industry": "Food & Beverage"
+  },
+  {
+    "id": "10",
+    "name": "James Anderson",
+    "role": "CEO",
+    "company": "EduTech Platform",
+    "content": "Adexcell built our educational platform from the ground up. The user experience is exceptional, and the scalable architecture has supported our rapid growth. Their ongoing support has been invaluable.",
+    "rating": 5,
+    "avatar": "https://i.ibb.co.com/DfyF1G4x/businessman-lo6.png",
+    "project": "Educational Platform Development",
+    "industry": "Education Technology"
+  },
+  {
+    "id": "11",
+    "name": "Sophie Laurent",
+    "role": "Marketing Manager",
+    "company": "Fashion Forward",
+    "content": "The e-commerce website Adexcell created for us is absolutely stunning. It perfectly showcases our fashion collections and has resulted in a 180% increase in online sales. The mobile experience is flawless.",
+    "rating": 5,
+    "avatar": "https://i.ibb.co.com/FkhVQMCP/professional-profile-pictures-1500-x-2100-bvjgzg0cwa8r051t.jpg",
+    "project": "Fashion E-commerce Website",
+    "industry": "Fashion"
+  },
+  {
+    "id": "12",
+    "name": "Thomas Mueller",
+    "role": "Founder",
+    "company": "GreenTech Innovations",
+    "content": "Adexcell helped us launch our sustainability-focused platform with a website that truly represents our mission. Their understanding of our values and ability to translate them into digital form was remarkable.",
+    "rating": 5,
+    "avatar": "https://i.ibb.co.com/YBmxYXC8/premium-photo-1689562473471-6e736b8afe15.jpg",
+    "project": "Sustainability Platform",
+    "industry": "Environmental Technology"
+  }
+]

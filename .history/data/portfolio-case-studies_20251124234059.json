@@ -1,0 +1,255 @@
+[
+  {
+    "id": "fast-reliable-mobile-mechanic",
+    "title": "Mobile Mechanic & Tire Inspection Platform",
+    "category": "WordPress Development",
+    "description": "A hybrid B2B and B2C automotive platform specializing in mobile tire/wheel inspections, featuring custom booking logic and fleet management tools.",
+    "image": "/auto1.png",
+    "technologies": [
+      "WordPress",
+      "PHP",
+      "MySQL",
+      "Custom Plugins",
+      "JavaScript"
+    ],
+    "liveUrl": "https://fastandreliablemobilemechanic.com/",
+    "client": "Fast & Reliable Mobile Mechanic",
+    "duration": "3 months",
+    "teamSize": "3 developers",
+    "overview": "Fast & Reliable Mobile Mechanic required a digital transformation to manage their dual B2B and B2C operations. They needed a robust system to handle mobile service dispatching, wheel inspections, and fleet management for business clients, all while maintaining a user-friendly experience for individual car owners.",
+    "challenge": "The client faced significant operational bottlenecks due to manual scheduling and scattered inspection data. Their existing workflow struggled to differentiate between simple consumer requests and complex B2B fleet inspections. They needed a solution to automate booking, generate professional inspection reports, and handle high-volume traffic without compromising site performance.",
+    "solution": "We built a scalable platform on WordPress, leveraging its flexibility while engineering custom PHP plugins to handle specific business logic. We developed a bespoke booking engine that accommodates mobile service logistics and a dedicated B2B portal for fleet managers. The database was optimized to store detailed tire and wheel inspection histories, accessible via a secure client dashboard.",
+    "results": [
+      "40% reduction in administrative scheduling time",
+      "200% increase in online service bookings",
+      "Seamless handling of 500+ monthly inspection reports",
+      "Zero downtime during high-traffic service hours",
+      "35% growth in B2B fleet partnership inquiries"
+    ],
+    "features": [
+      "Custom PHP-based appointment scheduling system",
+      "B2B Fleet Management Portal",
+      "Interactive Tire & Wheel Inspection Reporting",
+      "Automated Service Dispatch Logic",
+      "Mobile-first responsive design for roadside access",
+      "Secure Customer Data & History Storage",
+      "Real-time Service Area Verification",
+      "Integrated Contact & Quote Forms",
+      "SEO-optimized service pages",
+      "Fast-loading media gallery for past works"
+    ],
+    "testimonial": {
+      "quote": "Adexcell understood the complexity of our mobile mechanic business immediately. The custom plugins they built transformed how we handle inspections and bookings. We can now serve both our individual and corporate clients with total efficiency.",
+      "author": "Anand Thomas",
+      "position": "Founder, Fast & Reliable Mobile Mechanic"
+    }
+  },
+  {
+    "id": "sparlax-spa-finder",
+    "title": "Sparlax: Dubai Spa Directory & Vendor Platform",
+    "category": "WordPress Development",
+    "description": "A premier directory platform for Dubai's wellness industry allowing spa owners to purchase promotional packages. Built with a custom WordPress theme and bespoke plugins for vendor management.",
+    "image": "/spa.png",
+    "technologies": [
+      "WordPress",
+      "Custom Theme Dev",
+      "PHP",
+      "Custom Plugins",
+      "Payment Integration"
+    ],
+    "liveUrl": "https://sparlax.com/",
+    "client": "Sparlax Dubai",
+    "duration": "3 months",
+    "teamSize": "4 developers",
+    "overview": "Sparlax required a sophisticated digital marketplace to connect Dubai's luxury spa seekers with premium service providers. The core requirement was a monetization model where spa owners could register, purchase promotional packages, and manage their listings to boost visibility in a competitive market.",
+    "challenge": "The client needed a system more complex than a standard directory. They required a tiered 'Pay-to-Promote' logic where listing visibility was directly tied to the subscription package purchased by the vendor. Standard plugins were insufficient for the specific billing cycles and profile customization options required by high-end spa brands in Dubai.",
+    "solution": "We developed a fully custom WordPress theme to reflect the luxury aesthetic of the Dubai wellness sector. On the backend, we engineered a custom PHP plugin to handle the 'Vendor Package System.' This solution automates subscription billing, manages listing expiration dates, and dynamically adjusts search ranking based on the vendor's active package tier.",
+    "results": [
+      "Successful onboarding of 50+ premium spa centers in the first month",
+      "100% automated vendor subscription and renewal process",
+      "40% increase in user engagement due to optimized search filters",
+      "Zero payment gateway errors during high-volume transaction periods",
+      "Top-ranking SEO performance for Dubai-specific wellness keywords"
+    ],
+    "features": [
+      "Custom Vendor Subscription & Package Management System",
+      "Automated 'Pay-to-Promote' Listing Logic",
+      "Bespoke Vendor Dashboards for Profile Management",
+      "Advanced Search & Filter (Location, Treatment Type, Price)",
+      "Secure Payment Gateway Integration for Package Purchases",
+      "Custom WordPress Theme Development (No page builders)",
+      "Review and Rating System for User Trust",
+      "Mobile-Responsive Layout for Tourists & Residents",
+      "Automated Invoice Generation for Vendors",
+      "Multi-language support (Arabic & English) capability"
+    ],
+    "testimonial": {
+      "quote": "Adexcell delivered a platform that perfectly balances user experience with our business model. The custom package system they developed allows our vendors to easily upgrade their promotions, automating our revenue stream completely.",
+      "author": "Kolpo",
+      "position": "Founder, Sparlax"
+    }
+  },
+  {
+    "id": "drip-gym-ecommerce",
+    "title": "Drip Gym: Premium Wellness & IV Therapy Store",
+    "category": "Full Stack E-commerce",
+    "description": "A high-performance custom e-commerce web application for wellness products. Built with Next.js and Node.js to ensure lightning-fast page loads, strict security compliance, and a seamless user experience.",
+    "image": "/botox.png",
+    "technologies": [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "MongoDB",
+      "Stripe",
+      "Tailwind CSS"
+    ],
+    "liveUrl": "https://dripgym.com/",
+    "client": "Drip Gym",
+    "duration": "4 months",
+    "teamSize": "4 developers",
+    "overview": "Drip Gym required a sophisticated, custom-built e-commerce platform to retail their IV therapy kits and wellness supplements. They needed a solution that offered complete control over the user journey, ensuring strict regulatory compliance while delivering a high-end, app-like shopping experience.",
+    "challenge": "The client found that standard CMS platforms were too rigid for their specific needs regarding compliance displays and custom product logic. They needed a system that could handle dynamic product data, ensure absolute security for user health data, and provide Server-Side Rendering (SSR) for optimal SEO ranking in the competitive health niche.",
+    "solution": "We engineered a modern, headless e-commerce architecture. We used Next.js (TypeScript) for the frontend to achieve sub-second page loads and superior SEO via Server-Side Rendering. The backend is a robust Node.js and Express API coupled with MongoDB, allowing for flexible data schemas to manage complex product ingredients and legal disclaimers efficiently.",
+    "results": [
+      "Score of 98/100 on Google PageSpeed Insights due to Next.js optimization",
+      "Seamless Stripe integration for secure, one-click checkout",
+      "Dynamic rendering of FDA compliance notices based on product category",
+      "Highly scalable MongoDB architecture handling thousands of SKUs",
+      "Zero-downtime deployment pipeline"
+    ],
+    "features": [
+      "Server-Side Rendering (SSR) for SEO",
+      "Custom Node.js/Express REST API",
+      "MongoDB Aggregation Pipelines for Product Filtering",
+      "JWT (JSON Web Token) Secure Authentication",
+      "Stripe Payment Intent Integration",
+      "Real-time Inventory Management",
+      "Responsive Modern UI with Tailwind CSS",
+      "Dynamic Regulatory Disclaimer Component",
+      "Admin Dashboard for Order Management",
+      "Wishlist and Cart State Management"
+    ],
+    "testimonial": {
+      "quote": "The custom Next.js build provides a speed and fluidity that we simply couldn't get with other platforms. Our customers can browse treatments and check out instantly on mobile without any lag.",
+      "author": "Founder",
+      "position": "Drip Gym"
+    }
+  },
+  {
+    "id": "restaurant-website",
+    "title": "Restaurant Chain Website",
+    "category": "WordPress Development",
+    "description": "Multi-location restaurant website with online ordering, reservations, and menu management.",
+    "image": "/restaurant-website-design.png",
+    "technologies": ["WordPress", "WooCommerce", "Custom PHP", "MySQL"],
+    "liveUrl": "https://restaurant-chain.com",
+    "client": "Gourmet Bistro Chain",
+    "duration": "3 months",
+    "teamSize": "4 developers",
+    "overview": "Gourmet Bistro Chain needed a comprehensive website solution for their 15 restaurant locations. The website needed to handle online ordering, table reservations, menu management, and location-specific information while maintaining a consistent brand experience.",
+    "challenge": "Managing multiple restaurant locations with different menus, hours, and services required a complex content management system. The client needed online ordering capabilities, reservation systems, and the ability for each location to manage their own content while maintaining brand consistency.",
+    "solution": "We developed a custom WordPress solution with WooCommerce integration for online ordering. The system included a multi-site network for location management, custom post types for menus and events, and integrated reservation system. We created a custom admin interface for easy content management across all locations.",
+    "results": [
+      "400% increase in online orders",
+      "250% improvement in table reservation bookings",
+      "60% reduction in phone orders",
+      "180% increase in website traffic",
+      "90% customer satisfaction with online ordering"
+    ],
+    "features": [
+      "Multi-location management system",
+      "Online ordering with delivery/pickup options",
+      "Table reservation system",
+      "Dynamic menu management",
+      "Event booking and management",
+      "Customer loyalty program integration",
+      "Social media integration",
+      "SEO optimization for local search",
+      "Mobile-responsive design",
+      "Analytics and reporting dashboard"
+    ],
+    "testimonial": {
+      "quote": "Our new website has completely transformed our business. Online orders have quadrupled and managing all our locations is now effortless. Adexcell delivered beyond our expectations.",
+      "author": "David Park",
+      "position": "Operations Manager, Gourmet Bistro Chain"
+    }
+  },
+  {
+    "id": "fitness-app",
+    "title": "Fitness Tracking App",
+    "category": "App Development",
+    "description": "Comprehensive fitness app with workout tracking, nutrition planning, and social features.",
+    "image": "/fitness-app-interface.png",
+    "technologies": ["Flutter", "Firebase", "Node.js", "MongoDB"],
+    "liveUrl": "https://fitness-app-store.com",
+    "client": "FitLife Technologies",
+    "duration": "7 months",
+    "teamSize": "7 developers",
+    "overview": "FitLife Technologies wanted to create a comprehensive fitness app that would help users track their workouts, plan nutrition, and connect with a community of fitness enthusiasts. The app needed to work seamlessly across iOS and Android platforms.",
+    "challenge": "Creating a fitness app that could accurately track various types of workouts, integrate with wearable devices, provide personalized nutrition recommendations, and foster a social community required complex functionality and seamless user experience across multiple platforms.",
+    "solution": "We developed a cross-platform app using Flutter for consistent performance on both iOS and Android. The solution included workout tracking with AI-powered form analysis, personalized nutrition planning, social features for community engagement, and integration with popular fitness wearables and health apps.",
+    "results": [
+      "1M+ downloads in first year",
+      "4.7/5 star rating on app stores",
+      "85% user retention rate after 30 days",
+      "300% increase in user workout frequency",
+      "Featured in App Store and Google Play"
+    ],
+    "features": [
+      "AI-powered workout tracking and form analysis",
+      "Personalized nutrition planning",
+      "Social community features",
+      "Wearable device integration",
+      "Progress tracking and analytics",
+      "Custom workout plan creation",
+      "Video exercise library",
+      "Meal planning and recipe suggestions",
+      "Achievement badges and challenges",
+      "Personal trainer booking system"
+    ],
+    "testimonial": {
+      "quote": "This app has revolutionized how our users approach fitness. The AI-powered features and community aspects have created incredible engagement. Adexcell truly understood our vision.",
+      "author": "Lisa Thompson",
+      "position": "Founder, FitLife Technologies"
+    }
+  },
+  {
+    "id": "tech-startup",
+    "title": "Tech Startup Website",
+    "category": "Web Development",
+    "description": "Modern startup website with investor portal, team management, and product showcase.",
+    "image": "/tech-startup-website.png",
+    "technologies": ["Next.js", "Sanity CMS", "Vercel", "TypeScript"],
+    "liveUrl": "https://tech-startup.com",
+    "client": "InnovateAI Startup",
+    "duration": "2 months",
+    "teamSize": "3 developers",
+    "overview": "InnovateAI Startup needed a professional website to showcase their AI technology, attract investors, and recruit top talent. The website needed to effectively communicate their complex technology in an accessible way while maintaining a cutting-edge aesthetic.",
+    "challenge": "The startup needed to establish credibility in a competitive market while explaining complex AI technology to both technical and non-technical audiences. They also needed secure investor portal functionality and the ability to quickly update content as their product evolved.",
+    "solution": "We created a modern, responsive website using Next.js with Sanity CMS for easy content management. The solution included an interactive product demo, secure investor portal, team showcase, and blog platform. We implemented advanced animations and micro-interactions to create an engaging user experience.",
+    "results": [
+      "500% increase in investor inquiries",
+      "300% improvement in qualified job applications",
+      "250% increase in demo requests",
+      "Featured in 5 major tech publications",
+      "Secured Series A funding within 6 months"
+    ],
+    "features": [
+      "Interactive product demonstration",
+      "Secure investor portal with document access",
+      "Team showcase with dynamic profiles",
+      "Integrated blog platform",
+      "Advanced animations and micro-interactions",
+      "SEO optimization",
+      "Performance optimization",
+      "Mobile-responsive design",
+      "Analytics and tracking",
+      "Content management system"
+    ],
+    "testimonial": {
+      "quote": "Our new website has been instrumental in our fundraising success. Adexcell created a platform that perfectly represents our innovative technology and has helped us attract top-tier investors.",
+      "author": "Ahmed Hassan",
+      "position": "CEO, InnovateAI Startup"
+    }
+  }
+]

@@ -1,0 +1,359 @@
+[
+  {
+    "id": "fast-reliable-mobile-mechanic",
+    "title": "Mobile Mechanic & Tire Inspection Platform",
+    "category": "WordPress Development",
+    "description": "A hybrid B2B and B2C automotive platform specializing in mobile tire/wheel inspections, featuring custom booking logic and fleet management tools.",
+    "image": "/auto1.png",
+    "technologies": [
+      "WordPress",
+      "PHP",
+      "MySQL",
+      "Custom Plugins",
+      "JavaScript"
+    ],
+    "liveUrl": "https://fastandreliablemobilemechanic.com/",
+    "client": "Fast & Reliable Mobile Mechanic",
+    "duration": "3 months",
+    "teamSize": "3 developers",
+    "overview": "Fast & Reliable Mobile Mechanic required a digital transformation to manage their dual B2B and B2C operations. They needed a robust system to handle mobile service dispatching, wheel inspections, and fleet management for business clients, all while maintaining a user-friendly experience for individual car owners.",
+    "challenge": "The client faced significant operational bottlenecks due to manual scheduling and scattered inspection data. Their existing workflow struggled to differentiate between simple consumer requests and complex B2B fleet inspections. They needed a solution to automate booking, generate professional inspection reports, and handle high-volume traffic without compromising site performance.",
+    "solution": "We built a scalable platform on WordPress, leveraging its flexibility while engineering custom PHP plugins to handle specific business logic. We developed a bespoke booking engine that accommodates mobile service logistics and a dedicated B2B portal for fleet managers. The database was optimized to store detailed tire and wheel inspection histories, accessible via a secure client dashboard.",
+    "results": [
+      "40% reduction in administrative scheduling time",
+      "200% increase in online service bookings",
+      "Seamless handling of 500+ monthly inspection reports",
+      "Zero downtime during high-traffic service hours",
+      "35% growth in B2B fleet partnership inquiries"
+    ],
+    "features": [
+      "Custom PHP-based appointment scheduling system",
+      "B2B Fleet Management Portal",
+      "Interactive Tire & Wheel Inspection Reporting",
+      "Automated Service Dispatch Logic",
+      "Mobile-first responsive design for roadside access",
+      "Secure Customer Data & History Storage",
+      "Real-time Service Area Verification",
+      "Integrated Contact & Quote Forms",
+      "SEO-optimized service pages",
+      "Fast-loading media gallery for past works"
+    ],
+    "testimonial": {
+      "quote": "Adexcell understood the complexity of our mobile mechanic business immediately. The custom plugins they built transformed how we handle inspections and bookings. We can now serve both our individual and corporate clients with total efficiency.",
+      "author": "Anand Thomas",
+      "position": "Founder, Fast & Reliable Mobile Mechanic"
+    }
+  },
+  {
+    "id": "sparlax-spa-finder",
+    "title": "Sparlax: Dubai Spa Directory & Vendor Platform",
+    "category": "WordPress Development",
+    "description": "A premier directory platform for Dubai's wellness industry allowing spa owners to purchase promotional packages. Built with a custom WordPress theme and bespoke plugins for vendor management.",
+    "image": "/spa.png",
+    "technologies": [
+      "WordPress",
+      "Custom Theme Dev",
+      "PHP",
+      "Custom Plugins",
+      "Payment Integration"
+    ],
+    "liveUrl": "https://sparlax.com/",
+    "client": "Sparlax Dubai",
+    "duration": "3 months",
+    "teamSize": "4 developers",
+    "overview": "Sparlax required a sophisticated digital marketplace to connect Dubai's luxury spa seekers with premium service providers. The core requirement was a monetization model where spa owners could register, purchase promotional packages, and manage their listings to boost visibility in a competitive market.",
+    "challenge": "The client needed a system more complex than a standard directory. They required a tiered 'Pay-to-Promote' logic where listing visibility was directly tied to the subscription package purchased by the vendor. Standard plugins were insufficient for the specific billing cycles and profile customization options required by high-end spa brands in Dubai.",
+    "solution": "We developed a fully custom WordPress theme to reflect the luxury aesthetic of the Dubai wellness sector. On the backend, we engineered a custom PHP plugin to handle the 'Vendor Package System.' This solution automates subscription billing, manages listing expiration dates, and dynamically adjusts search ranking based on the vendor's active package tier.",
+    "results": [
+      "Successful onboarding of 50+ premium spa centers in the first month",
+      "100% automated vendor subscription and renewal process",
+      "40% increase in user engagement due to optimized search filters",
+      "Zero payment gateway errors during high-volume transaction periods",
+      "Top-ranking SEO performance for Dubai-specific wellness keywords"
+    ],
+    "features": [
+      "Custom Vendor Subscription & Package Management System",
+      "Automated 'Pay-to-Promote' Listing Logic",
+      "Bespoke Vendor Dashboards for Profile Management",
+      "Advanced Search & Filter (Location, Treatment Type, Price)",
+      "Secure Payment Gateway Integration for Package Purchases",
+      "Custom WordPress Theme Development (No page builders)",
+      "Review and Rating System for User Trust",
+      "Mobile-Responsive Layout for Tourists & Residents",
+      "Automated Invoice Generation for Vendors",
+      "Multi-language support (Arabic & English) capability"
+    ],
+    "testimonial": {
+      "quote": "Adexcell delivered a platform that perfectly balances user experience with our business model. The custom package system they developed allows our vendors to easily upgrade their promotions, automating our revenue stream completely.",
+      "author": "Kolpo",
+      "position": "Founder, Sparlax"
+    }
+  },
+  {
+    "id": "drip-gym-ecommerce",
+    "title": "Drip Gym: Premium Wellness & IV Therapy Store",
+    "category": "Full Stack E-commerce",
+    "description": "A high-performance custom e-commerce web application for wellness products. Built with Next.js and Node.js to ensure lightning-fast page loads, strict security compliance, and a seamless user experience.",
+    "image": "/botox.png",
+    "technologies": [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "MongoDB",
+      "Stripe",
+      "Tailwind CSS"
+    ],
+    "liveUrl": "https://dripgym.com/",
+    "client": "Drip Gym",
+    "duration": "4 months",
+    "teamSize": "4 developers",
+    "overview": "Drip Gym required a sophisticated, custom-built e-commerce platform to retail their IV therapy kits and wellness supplements. They needed a solution that offered complete control over the user journey, ensuring strict regulatory compliance while delivering a high-end, app-like shopping experience.",
+    "challenge": "The client found that standard CMS platforms were too rigid for their specific needs regarding compliance displays and custom product logic. They needed a system that could handle dynamic product data, ensure absolute security for user health data, and provide Server-Side Rendering (SSR) for optimal SEO ranking in the competitive health niche.",
+    "solution": "We engineered a modern, headless e-commerce architecture. We used Next.js (TypeScript) for the frontend to achieve sub-second page loads and superior SEO via Server-Side Rendering. The backend is a robust Node.js and Express API coupled with MongoDB, allowing for flexible data schemas to manage complex product ingredients and legal disclaimers efficiently.",
+    "results": [
+      "Score of 98/100 on Google PageSpeed Insights due to Next.js optimization",
+      "Seamless Stripe integration for secure, one-click checkout",
+      "Dynamic rendering of FDA compliance notices based on product category",
+      "Highly scalable MongoDB architecture handling thousands of SKUs",
+      "Zero-downtime deployment pipeline"
+    ],
+    "features": [
+      "Server-Side Rendering (SSR) for SEO",
+      "Custom Node.js/Express REST API",
+      "MongoDB Aggregation Pipelines for Product Filtering",
+      "JWT (JSON Web Token) Secure Authentication",
+      "Stripe Payment Intent Integration",
+      "Real-time Inventory Management",
+      "Responsive Modern UI with Tailwind CSS",
+      "Dynamic Regulatory Disclaimer Component",
+      "Admin Dashboard for Order Management",
+      "Wishlist and Cart State Management"
+    ],
+    "testimonial": {
+      "quote": "The custom Next.js build provides a speed and fluidity that we simply couldn't get with other platforms. Our customers can browse treatments and check out instantly on mobile without any lag.",
+      "author": "Khurram",
+      "position": "Founder, Drip Gym"
+    }
+  },
+  {
+    "id": "shikkha-lms-platform",
+    "title": "Shikkha: Modern Learning Management System",
+    "category": "EdTech Development",
+    "description": "A comprehensive educational platform enabling seamless course management, student progress tracking, and interactive learning. Built with a robust full-stack architecture using Next.js and Material UI.",
+    "image": "/lms1.png",
+    "technologies": [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "MongoDB",
+      "Mongoose",
+      "Material UI"
+    ],
+    "liveUrl": "https://www.shikkha.dev/",
+    "client": "Shikkha Dev",
+    "duration": "5 months",
+    "teamSize": "4 developers",
+    "overview": "Shikkha required a modern, scalable Learning Management System (LMS) to democratize access to education. The goal was to build a platform that simplifies the learning experience for students while providing instructors with powerful tools to create, manage, and monetize their courses without technical barriers.",
+    "challenge": "Traditional LMS platforms were often clunky, slow, or lacked intuitive design. The client needed a solution that combined the speed of a single-page application with the SEO benefits of a static site. Key challenges included structuring complex course data (modules, lessons, quizzes) and ensuring a responsive, accessible UI for students on varying device types.",
+    "solution": "We developed a custom full-stack solution using Next.js for high-performance rendering and SEO. We utilized Material UI to ensure a polished, accessible, and consistent design system across the platform. On the backend, Node.js and Mongoose were used to architect complex data schemas for user roles, course progression, and secure content delivery.",
+    "results": [
+      "40% higher student completion rates due to intuitive UI",
+      "Sub-second navigation between course lessons",
+      "Scalable database architecture supporting 10,000+ active students",
+      "Seamless instructor onboarding process",
+      "99.9% uptime during peak exam hours"
+    ],
+    "features": [
+      "Interactive Course Player with Video Support",
+      "Real-time Student Progress Tracking",
+      "Role-Based Access Control (Student/Instructor/Admin)",
+      "Secure Authentication & User Profiles",
+      "Dynamic Quiz & Assessment Engine",
+      "Material UI Design System Implementation",
+      "Server-Side Rendering for Course Catalog SEO",
+      "Advanced Course Filtering & Search",
+      "Instructor Dashboard for Content Management",
+      "Responsive Mobile Learning Interface"
+    ],
+    "testimonial": {
+      "quote": "Shikkha.dev has completely changed how we deliver content. The interface is incredibly clean thanks to Material UI, and the speed of the site keeps our students engaged without frustration.",
+      "author": "Head of Education",
+      "position": "Shikkha Platform"
+    }
+  },
+  {
+    "id": "transportation-thai",
+    "title": "Transportation Thai: Ride & Tour Booking",
+    "category": "Travel Tech Development",
+    "description": "A specialized travel platform connecting tourists in Thailand with reliable local drivers and premium tour packages. Built for speed and ease of use for travelers on the go.",
+    "image": "/thai.png",
+    "technologies": [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "MongoDB",
+      "Google Maps API"
+    ],
+    "liveUrl": "https://transportionthai.vercel.app/",
+    "client": "Mr. Thanawat Kitchamnan",
+    "duration": "3 months",
+    "teamSize": "3 developers",
+    "overview": "Mr. Thanawat Kitchamnan identified a gap in the Thailand tourism market for a reliable, transparent platform that combines ride-sharing with curated tour experiences. The goal was to create a digital gateway that allows international tourists to book local transport and sightseeing packages securely, avoiding common tourist scams and language barriers.",
+    "challenge": "The primary challenge was managing the complex logistics of dual-service bookings (instant rides vs. scheduled tours) within a single interface. The system needed to handle dynamic pricing based on distance (for rides) and fixed pricing (for tours), all while ensuring the frontend was lightweight enough for tourists using roaming data connections.",
+    "solution": "We engineered a high-performance web application using Next.js to ensure fast load times and SEO visibility for Thailand travel keywords. We utilized TypeScript for type-safe code reliability and MongoDB to store complex booking data structures. The backend Node.js environment manages the logic between driver availability and user requests efficiently.",
+    "results": [
+      "Streamlined booking process reduced reservation time by 60%",
+      "Successfully handled 1,000+ mock transaction tests without latency",
+      "Optimized mobile interface for on-the-go tourist usage",
+      "Integrated dynamic route calculation for accurate fare estimation",
+      "Scalable architecture ready for nationwide expansion"
+    ],
+    "features": [
+      "Dual Booking Engine (Ride-Hailing & Tour Packages)",
+      "Real-time Fare Estimation using Google Maps API",
+      "Interactive Tour Itinerary Display",
+      "Driver & Fleet Management Dashboard",
+      "Multi-step Booking Form with Validation",
+      "Secure User Authentication System",
+      "Responsive Mobile-First Design",
+      "Ride History & Status Tracking",
+      "Admin Panel for Pricing Adjustments",
+      "SEO Optimized for Thailand Tourism"
+    ],
+    "testimonial": {
+      "quote": "The team understood my vision for a safer, more modern transport solution for Thailand. The platform is fast, professional, and exactly what my business needed to launch.",
+      "author": "Mr. Thanawat Kitchamnan",
+      "position": "Founder, Transportation Thai"
+    }
+  },
+  {
+    "id": "offpro-marketing",
+    "title": "Offpro: Japanese Digital Marketing Agency",
+    "category": "Corporate Development",
+    "description": "A sleek, high-performance corporate website for a Japanese digital marketing agency. Designed to showcase SNS marketing services and portfolio cases with superior SEO performance.",
+    "image": "/offpro.png",
+    "technologies": [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "MongoDB",
+      "Framer Motion"
+    ],
+    "liveUrl": "https://offpro.jp/",
+    "client": "Offpro Japan",
+    "duration": "3 months",
+    "teamSize": "4 developers",
+    "overview": "Offpro is a dynamic marketing agency in Japan specializing in SNS strategies (Instagram/TikTok) and video production. They required a modern digital headquarters that could validate their expertise to B2B clients and serve as a lead generation engine for their consulting services.",
+    "challenge": "The client needed to move away from a generic template to a custom solution that offered faster performance and better SEO rankings in the competitive Japanese market. A key challenge was creating a content management structure that allowed non-technical staff to update portfolio items and news while maintaining strict design consistency and fast load speeds.",
+    "solution": "We engineered a custom Next.js application using TypeScript to ensure a bug-free, robust codebase. We implemented Server-Side Rendering (SSR) to maximize SEO visibility for Japanese marketing keywords. The backend utilizes Node.js and MongoDB to serve dynamic content (case studies and blogs) instantly, coupled with smooth animations to reflect the agency's creative edge.",
+    "results": [
+      "Achieved 'A' grade performance on GTMetrix",
+      "40% increase in organic traffic within 2 months",
+      "Seamless integration of dynamic portfolio CMS",
+      "Reduced bounce rate by 25% due to faster navigation",
+      "Fully responsive design across all Japanese mobile devices"
+    ],
+    "features": [
+      "Server-Side Rendering for Japanese SEO Optimization",
+      "Dynamic Portfolio & Case Study Management",
+      "Custom Contact Form with Auto-Responder",
+      "Interactive UI Animations",
+      "Responsive Mobile-First Architecture",
+      "Fast-Loading Video Background Integration",
+      "Secure MongoDB Database for Content Storage",
+      "Modern minimalist Japanese design aesthetic",
+      "News and Blog Section with Pagination",
+      "Automated Sitemap Generation"
+    ],
+    "testimonial": {
+      "quote": "Our new website perfectly captures our agency's professionalism. The speed and design have significantly improved how potential clients perceive our brand. The development team was precise and efficient.",
+      "author": "CEO",
+      "position": "Offpro Japan"
+    }
+  },
+  {
+    "id": "opshop-bd-ecommerce",
+    "title": "OpShop BD: Cross-Border Sourcing Platform",
+    "category": "E-commerce Development",
+    "description": "A specialized e-commerce solution enabling direct product sourcing from China. Features automated currency conversion, international logistics tracking, and a seamless ordering system for imported goods.",
+    "image": "/opshop-preview.png",
+    "technologies": ["Next.js", "TypeScript", "Node.js", "MongoDB", "Redux"],
+    "liveUrl": "https://opshopbd.net/",
+    "client": "OpShop BD",
+    "duration": "4 months",
+    "teamSize": "4 developers",
+    "overview": "OpShop BD required a bridge between Chinese manufacturing marketplaces and Bangladeshi consumers. The goal was to build a platform where users could easily browse, order, and pay for products sourced directly from China, removing the complexities of international payments and customs for the end-user.",
+    "challenge": "The main technical challenge was creating a transparent pricing engine that could account for fluctuating exchange rates (CNY to BDT), estimated shipping weights, and customs duties in real-time. Additionally, the system needed to track a multi-stage logistics chain: from the Chinese supplier to the China warehouse, then to the Bangladesh warehouse, and finally to the customer's doorstep.",
+    "solution": "We developed a robust full-stack application using Next.js for a fast, responsive storefront. The Node.js backend implements a complex pricing algorithm that automatically calculates total landed costs. We built a granular order tracking system using MongoDB, allowing admins to update status at every logistical checkpoint (e.g., 'Received in China Warehouse', 'Shipped to BD'), keeping customers fully informed.",
+    "results": [
+      "Automated pricing reduced manual quote time by 90%",
+      "Successfully processed 5,000+ cross-border orders in the first quarter",
+      "Enhanced user trust via granular shipment tracking steps",
+      "Seamless mobile experience for 70% of the user base",
+      "Scalable architecture ready for API integration with 1688/TaoBao"
+    ],
+    "features": [
+      "Real-time Currency Conversion (CNY to BDT)",
+      "Multi-Stage Logistics & Order Tracking System",
+      "Wallet & Advance Payment System",
+      "Automated Shipping Weight Calculator",
+      "Custom Admin Dashboard for Warehouse Management",
+      "Image Search Capability for Product Sourcing",
+      "User Wishlist & Cart Persistence",
+      "Secure Payment Gateway Integration",
+      "Responsive Mobile-First UI",
+      "Invoice Generation with Breakdown of Charges"
+    ],
+    "testimonial": {
+      "quote": "Adexcell built a system that handles the chaos of international logistics perfectly. Our customers love the transparency of the tracking features, and the automated pricing has saved our team countless hours.",
+      "author": "Founder",
+      "position": "OpShop BD"
+    }
+  },
+  {
+    "id": "dazzle-electronics",
+    "title": "Dazzle: Premium Electronics & Gadget Store",
+    "category": "E-commerce Development",
+    "description": "A comprehensive e-commerce platform for high-end electronics, laptops, and accessories. Features advanced product filtering, warranty verification systems, and a high-performance cart for tech enthusiasts.",
+    "image": "/e.png",
+    "technologies": [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "MongoDB",
+      "Redux",
+      "Tailwind CSS"
+    ],
+    "liveUrl": "https://dazzle.com.bd/",
+    "client": "Dazzle BD",
+    "duration": "4 months",
+    "teamSize": "5 developers",
+    "overview": "Dazzle required a state-of-the-art digital storefront to represent their inventory of premium gadgets, from MacBooks to the latest smartphones. The goal was to build a site that mirrored the quality of the products sold—fast, sleek, and reliable—while managing a complex inventory of high-value items.",
+    "challenge": "The primary challenge was managing complex product variations (Color, Storage, RAM, Region) for thousands of electronics SKUs without slowing down the site. Additionally, selling high-ticket items requires high consumer trust; the site needed features like warranty verification and precise stock indicators to prevent overselling scarce items.",
+    "solution": "We developed a high-speed Next.js application using Redux for complex global state management (cart and user preferences). We engineered a flexible MongoDB schema to handle detailed technical specifications for comparison. A custom 'Warranty Checker' portal was integrated, allowing customers to verify product authenticity using serial numbers.",
+    "results": [
+      "50% increase in mobile sales due to optimized responsive UI",
+      "Reduced customer support queries by 30% via automated warranty checker",
+      "Sub-second page transitions improving user retention",
+      "Successful handling of 'flash sale' traffic spikes",
+      "Improved SEO rankings for specific gadget model keywords"
+    ],
+    "features": [
+      "Advanced Product Filtering (Brand, Specs, Price)",
+      "Real-time Stock Availability & Low Stock Alerts",
+      "Serial Number Based Warranty Verification System",
+      "Product Comparison Tool for Tech Specs",
+      "Secure Payment Gateway & EMI Calculator",
+      "User Dashboard for Order Tracking & RMA",
+      "Dynamic Search with Auto-Suggestions",
+      "Related Accessories Recommendation Engine",
+      "SEO-Optimized Product Pages (SSR)",
+      "Wishlist and Price Drop Notifications"
+    ],
+    "testimonial": {
+      "quote": "The platform Adexcell built is as premium as the products we sell. The inventory management is seamless, and our customers love the ability to check their warranty status online instantly.",
+      "author": "Managing Director",
+      "position": "Dazzle BD"
+    }
+  }
+]

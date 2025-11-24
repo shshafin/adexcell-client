@@ -1,0 +1,86 @@
+export const portfolioProjects = [
+  {
+    id: "fast-reliable-mobile-mechanic",
+    title: "Fast & Reliable Mobile Mechanic Platform",
+    category: "WordPress Development",
+    description:
+      "A comprehensive B2B and B2C automotive platform specializing in mobile tire and wheel inspections. Built on WordPress with custom-developed PHP plugins to handle complex scheduling, service dispatching, and client management.",
+    image: "/auto1.png",
+    technologies: ["WordPress", "PHP", "MySQL", "JavaScript", "Custom Plugins"],
+    liveUrl: "https://fastandreliablemobilemechanic.com/",
+    caseStudyUrl: "/portfolio/fast-reliable-mobile-mechanic",
+  },
+  {
+    id: "sparlax-spa-finder",
+    title: "Sparlax: Premier Spa Directory & Promotion Platform",
+    category: "WordPress Development",
+    description:
+      "A specialized directory platform for Dubai's wellness industry connecting customers with luxury spa centers. Built with a custom WordPress theme and bespoke plugins to manage vendor subscriptions and promotional packages.",
+    image: "/spa.png",
+    technologies: [
+      "WordPress",
+      "PHP",
+      "Custom Theme Dev",
+      "Custom Plugins",
+      "Payment Integration",
+    ],
+    liveUrl: "https://sparlax.com/",
+    caseStudyUrl: "/portfolio/sparlax-spa-finder",
+  },
+  {
+    id: "drip-gym-ecommerce",
+    title: "Drip Gym: Premium Wellness & IV Therapy Store",
+    category: "E-commerce Development",
+    description:
+      "A high-end e-commerce platform for wellness and IV therapy solutions. Designed with strict regulatory compliance standards, educational product layouts, and a seamless checkout experience for health-conscious consumers.",
+    image: "/botox.png",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "MongoDB",
+      "Tailwind CSS",
+    ],
+    liveUrl: "https://dripgym.com/",
+    caseStudyUrl: "/portfolio/drip-gym-ecommerce",
+  },
+  {
+    id: "shikkha-lms-platform",
+    title: "Shikkha: Modern Learning Management System",
+    category: "EdTech Development",
+    description:
+      "A comprehensive educational platform enabling seamless course management, student progress tracking, and interactive learning. Built with a robust full-stack architecture for scalability and high performance.",
+    image: "/shikkha-lms-dashboard.png",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "MongoDB",
+      "Material UI",
+    ],
+    liveUrl: "https://www.shikkha.dev/",
+    caseStudyUrl: "/portfolio/shikkha-lms-platform",
+  },
+  {
+    id: "fitness-app",
+    title: "Fitness Tracking App",
+    category: "App Development",
+    description:
+      "Comprehensive fitness app with workout tracking, nutrition planning, and social features.",
+    image: "/fitness-app-interface.png",
+    technologies: ["Flutter", "Firebase", "Node.js", "MongoDB"],
+    liveUrl: "https://fitness-app-store.com",
+    caseStudyUrl: "/portfolio/fitness-app",
+  },
+  {
+    id: "tech-startup",
+    title: "Tech Startup Website",
+    category: "Web Development",
+    description:
+      "Modern startup website with investor portal, team management, and product showcase.",
+    image: "/tech-startup-website.png",
+    technologies: ["Next.js", "Sanity CMS", "Vercel", "TypeScript"],
+    liveUrl: "https://tech-startup.com",
+    caseStudyUrl: "/portfolio/tech-startup",
+  },
+];
